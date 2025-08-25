@@ -1,0 +1,31 @@
+🕵️‍♂️ Judge the Bot: An AI Detective’s Blog
+
+Hey there, fellow tech detectives! Today, I’m putting on my Responsible AI Inspector hat and digging into two real-world cases where AI might be doing some shady business. Let’s shine a flashlight on what’s happening, why it’s fishy, and how we can fix it.
+
+Case 1: The Hiring Bot 👩‍💻🚫
+
+What’s happening:
+A company uses an AI system to scan through piles of job applications. Sounds efficient, right? But here’s the catch — the bot tends to reject more women, especially those with career gaps (like maternity leave).
+
+What’s problematic:
+The AI is basically repeating old human biases. If the data it learned from was biased (say, historically more men in leadership roles), then the bot is just a copy-paste of discrimination — but faster. That means qualified women get unfairly screened out before they even get a chance.
+
+How to fix it:
+The company should audit the AI’s training data and outcomes for bias, then retrain it with more balanced and representative examples. Even better, add a human-in-the-loop step — recruiters double-check flagged cases to make sure no unfair rejections happen.
+
+Case 2: The School Proctoring AI 🎓👀
+
+What’s happening:
+An AI proctoring system watches students during online exams. If your eyes move around too much, it marks you as “cheating.”
+
+What’s problematic:
+Yikes. This bot confuses natural human behavior with dishonesty. Neurodivergent students, people with tics, or even those with shaky internet cameras get flagged unfairly. That’s not just unfair — it’s stressful and could harm a student’s future opportunities.
+
+How to fix it:
+Instead of relying only on eye movement, the system should use multiple signals (like keystrokes, browser activity, or suspicious patterns) and always involve a teacher review before labeling a student. Context matters — not every side-eye is a crime.
+
+🔍 Final Verdict
+
+AI can be powerful, but without accountability, fairness, and transparency, it’s like letting a rookie cop loose with no training. As Responsible AI Inspectors, our job is to keep these bots honest — so humans don’t get unfairly punished by machines.
+
+Remember: AI isn’t just about intelligence, it’s about responsibility.
